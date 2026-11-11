@@ -4,15 +4,14 @@
 
 ### Software Engineer @ Nagarro · AI Systems & Agentic Frameworks
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1100&color=8A2BE2&center=true&vCenter=true&width=750&lines=Building+Phoenix+OS+%40+Nagarro;Agentic+SDLC+%C2%B7+24+Agents+%C2%B7+126-File+Memory;Java+%C2%B7+Spring+Boot+%C2%B7+Next.js+%C2%B7+MCP;Codeforces+Specialist+%C2%B7+500%2B+DSA+Solved" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1100&color=8A2BE2&center=true&vCenter=true&width=750&lines=Building+Phoenix+OS+%40+Nagarro;Agentic+SDLC+%C2%B7+24+Agents+%C2%B7+126-File+Memory;Java+%C2%B7+Spring+Boot+%C2%B7+Next.js+%C2%B7+MCP;500%2B+DSA+Problems+Solved" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=harshcode1&label=Profile%20views&color=8A2BE2&style=for-the-badge" alt="Profile views" />
 
 <br /><br />
 
-<a href="https://www.linkedin.com/in/harsh-soni-885651221/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/harsh-soni/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://leetcode.com/SONI_HARSH/"><img src="https://img.shields.io/badge/Leetcode-FFA500?style=for-the-badge&logo=leetcode&logoColor=white" /></a>
-<a href="https://codeforces.com/profile/harshsoni_cf"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" /></a>
 <a href="mailto:harsh9995soni@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://x.com/Harsh21_Soni"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
 <a href="https://harsh-portfolio-psi-one.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" /></a>
@@ -29,7 +28,7 @@
 - 🏦 Shipped performance improvements on enterprise banking-sector microservices (Spring Boot, multi-threaded modules)
 - 🔭 Currently deep in **Spring Boot microservices**, **Next.js**, and **multi-agent AI orchestration**
 - 🧠 Alumnus of **[Amazon ML Summer School '23](https://drive.google.com/file/d/1V4rmHYpjghD-3Id72qTK7fu67MgWVMOP/view?usp=sharing)** (Top 5%, 60K+ applicants)
-- ⚔️ **Codeforces Specialist** (1600+ rating) &nbsp;|&nbsp; **500+ DSA problems** solved
+- ⚔️ **500+ DSA problems** solved across LeetCode and other platforms
 - 👯 Open to collaborate on **agentic AI** or impactful **open source** work
 - 📫 **harsh9995soni@gmail.com**
 
@@ -42,7 +41,7 @@
 <td width="50%" valign="top">
 
 ### 🔗 [TaskForge](https://github.com/harshcode1/TaskForge) — [Docs ↗](https://github.com/harshcode1/TaskForge/wiki)
-Jira-style project tracker with **live multi-user collaboration** (WebSocket/STOMP), an AI task assistant, and a Cmd+K command palette — 25 REST endpoints, JWT auth with **service-layer RBAC**, drag-and-drop Kanban, **57 frontend + 36 backend tests**, multi-stage Docker builds.
+Jira-style project tracker with **live multi-user collaboration** (WebSocket/STOMP), an AI task assistant, and a Cmd+K command palette — 26 REST endpoints, JWT auth with **service-layer RBAC**, Flyway migrations, drag-and-drop Kanban, **57 frontend + 183 backend tests**, multi-stage Docker builds.
 
 `Spring Boot 3.5.3` `Spring Security 6` `Next.js 14` `MySQL` `Docker`
 
@@ -50,37 +49,37 @@ Jira-style project tracker with **live multi-user collaboration** (WebSocket/STO
 <td width="50%" valign="top">
 
 ### 🧠 [BetterMind](https://github.com/harshcode1/BetterMind) — [Live Demo ↗](https://better-mind-mauve.vercel.app/)
-AI mental-health platform — TOTP **2FA**, AES encryption at rest, rate-limiter factory, 3-role RBAC, clinically-validated PHQ-9/GAD-7 assessments, AI companion.
+AI mental-health platform — TOTP **2FA**, AES-256-GCM encryption at rest, rate-limiter factory, 3-role RBAC, PHQ-9/GAD-7 assessments, Llama 3.3 AI companion, server-enforced guest mode, **368 tests**.
 
-`Next.js 14` `MongoDB` `OpenAI` `JWT + 2FA`
+`Next.js 14` `MongoDB` `Groq · Llama 3.3` `JWT + 2FA`
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🔌 [QueryConnect](https://github.com/harshcode1/QueryConnect)
-Community Q&A platform with a clean layered Spring Boot architecture and an **Angular 19** frontend, containerized end-to-end with Docker Compose.
+### 🎬 [ai-video-pipeline](https://github.com/harshcode1/ai-video-pipeline) — [Docs ↗](https://github.com/harshcode1/ai-video-pipeline/wiki)
+Resumable script-to-video pipeline — TTS + AI image generation + ffmpeg render. **Content-hash caching** re-runs only what changed, and a **pluggable provider abstraction** absorbed two image-API provider changes. **265 tests.**
 
-`Spring Boot 3.4.5` `Angular 19` `MySQL` `Docker`
+`Python` `TTS` `Image-Gen APIs` `ffmpeg`
 
 </td>
 <td width="50%" valign="top">
 
-### 🎬 [ai-video-pipeline](https://github.com/harshcode1/ai-video-pipeline) — [Docs ↗](https://github.com/harshcode1/ai-video-pipeline/wiki)
-Resumable AI video pipeline — TTS + AI image generation + ffmpeg render, with a **pluggable provider abstraction** that survived two live API-provider outages.
+### 📈 [Cryptonite](https://github.com/harshcode1/Cryptonite) — [Live Demo ↗](https://cryptonite-seven-phi.vercel.app/)
+Crypto market tracker and virtual trading simulator — 6 cached API routes behind a **multi-layer rate-limit fallback chain**, live P&L on a virtual wallet.
 
-`Python` `TTS` `Image-Gen APIs` `ffmpeg`
+`Next.js 14` `React 18` `CoinGecko API` `Recharts`
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### 📈 [Cryptonite](https://github.com/harshcode1/Cryptonite) — [Live Demo ↗](https://cryptonite-seven-phi.vercel.app/)
-PWA crypto trading simulator — 6 cached API routes behind a **4-layer fallback chain**, installable offline PWA, real-time P&L on a virtual wallet.
+### 🔌 [QueryConnect](https://github.com/harshcode1/QueryConnect)
+Community Q&A platform with a layered Spring Boot architecture and an **Angular 19** frontend, containerized end-to-end with Docker Compose.
 
-`Next.js 14` `React 18` `CoinGecko API` `Recharts`
+`Spring Boot 3.4.5` `Angular 19` `MySQL` `Docker`
 
 </td>
 </tr>
@@ -123,8 +122,7 @@ PWA crypto trading simulator — 6 cached API routes behind a **4-layer fallback
 
 ## 🏆 Achievements
 - 🥇 **[Amazon ML Summer School '23](https://drive.google.com/file/d/1V4rmHYpjghD-3Id72qTK7fu67MgWVMOP/view?usp=sharing)** — Selected from 60,000+ applicants (~5% acceptance rate)
-- ⚔️ **Codeforces Specialist** (1600+ rating, top 15% globally)
-- 👨‍💻 **500+ DSA problems** solved across LeetCode, Codeforces & HackerRank
+- 👨‍💻 **500+ DSA problems** solved across LeetCode and other platforms
 - ☁️ **AWS Certified** — Cloud Developing & Cloud Foundations
 
 <br/>
