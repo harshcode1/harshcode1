@@ -21,10 +21,10 @@
 
 ## 👨‍💻 About Me
 
-- 🏅 **[Amazon ML Summer School '23](https://drive.google.com/file/d/1V4rmHYpjghD-3Id72qTK7fu67MgWVMOP/view?usp=sharing)**: selected from 60,000+ applicants
 - 💼 **Software Engineer | Agentic AI Engineer @ Nagarro**, building AI-SDLC tooling · Prev. Full Stack Intern @ TailorTalk
 - 📚 Currently learning: agents from scratch, evals, RAG and MCP servers
 - ⚙️ Deep in **multi-agent orchestration**, **Spring Boot microservices** and **Next.js**
+- 🏅 **[Amazon ML Summer School '23](https://drive.google.com/file/d/1V4rmHYpjghD-3Id72qTK7fu67MgWVMOP/view?usp=sharing)**: selected from 60,000+ applicants
 - 🎓 B.Tech CSE, The NorthCap University, 2025
 - 🤝 Open to **agentic AI** and impactful **open source** work
 
