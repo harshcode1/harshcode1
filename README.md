@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:8A2BE2,100:1a0b2e&height=200&section=header&text=Harsh%20Soni&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%7C%20AI%20Agent%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Harsh Soni, Software Engineer | AI Agent Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:8A2BE2,100:1a0b2e&height=200&section=header&text=Harsh%20Soni&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%7C%20Agentic%20AI%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Harsh Soni, Software Engineer | Agentic AI Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1100&color=8A2BE2&center=true&vCenter=true&width=750&lines=Building+multi-agent+systems;Zero+to+Hero+in+Agentic+AI;Always+learning+new+things;Java+%C2%B7+Spring+Boot+%C2%B7+Next.js+%C2%B7+MCP;Codeforces+Specialist+%C2%B7+500%2B+DSA+Solved" alt="Typing SVG" />
 
@@ -21,10 +21,11 @@
 
 ## 👨‍💻 About Me
 
-- 💼 **Software Engineer | AI Agent Engineer @ Nagarro**, building AI-SDLC tooling · Prev. Full Stack Intern @ TailorTalk
+- 🏅 **[Amazon ML Summer School '23](https://drive.google.com/file/d/1V4rmHYpjghD-3Id72qTK7fu67MgWVMOP/view?usp=sharing)**: selected from 60,000+ applicants
+- 💼 **Software Engineer | Agentic AI Engineer @ Nagarro**, building AI-SDLC tooling · Prev. Full Stack Intern @ TailorTalk
 - 📚 Currently learning: agents from scratch, evals, RAG and MCP servers
 - ⚙️ Deep in **multi-agent orchestration**, **Spring Boot microservices** and **Next.js**
-- 🎓 B.Tech CSE, The NorthCap University, 2025 · CGPA 8.53
+- 🎓 B.Tech CSE, The NorthCap University, 2025
 - 🤝 Open to **agentic AI** and impactful **open source** work
 
 <div align="center">
