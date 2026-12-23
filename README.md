@@ -1,10 +1,8 @@
 <div align="center">
 
-# Harsh Soni
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:8A2BE2,100:1a0b2e&height=200&section=header&text=Harsh%20Soni&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%2B%20Agent%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Harsh Soni, Software Engineer + Agent Engineer" />
 
-### Software Engineer @ Nagarro · AI Systems & Agentic Frameworks
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1100&color=8A2BE2&center=true&vCenter=true&width=750&lines=Building+Phoenix+OS+%40+Nagarro;Agentic+SDLC+%C2%B7+24+Agents+%C2%B7+126-File+Memory;Java+%C2%B7+Spring+Boot+%C2%B7+Next.js+%C2%B7+MCP;Codeforces+Specialist+%C2%B7+500%2B+DSA+Solved" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1100&color=8A2BE2&center=true&vCenter=true&width=750&lines=Building+multi-agent+systems;Zero+to+Hero+in+Agentic+AI;Java+%C2%B7+Spring+Boot+%C2%B7+Next.js+%C2%B7+MCP;Codeforces+Specialist+%C2%B7+500%2B+DSA+Solved" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=harshcode1&label=Profile%20views&color=8A2BE2&style=for-the-badge" alt="Profile views" />
 
@@ -23,15 +21,14 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech CSE Graduate, The NorthCap University, 2025 &nbsp;|&nbsp; CGPA: 8.53
-- 💼 **Software Engineer @ Nagarro** &nbsp;·&nbsp; Prev. Full Stack Intern @ TailorTalk
-- 🤖 Building **Phoenix OS** — an agentic, spec-driven SDLC framework where **24 specialized agents** read/write against a **126-file memory layer** to turn AI coding assistants into deterministic delivery systems, tool-agnostic across Claude Code, Copilot, Codex & Cursor
-- 🏦 Shipped performance improvements on enterprise banking-sector microservices (Spring Boot, multi-threaded modules)
-- 🔭 Currently deep in **Spring Boot microservices**, **Next.js**, and **multi-agent AI orchestration**
-- 🧠 Alumnus of **[Amazon ML Summer School '23](https://drive.google.com/file/d/1V4rmHYpjghD-3Id72qTK7fu67MgWVMOP/view?usp=sharing)** (Top 5%, 60K+ applicants)
-- ⚔️ **Codeforces Specialist** (1600+ rating) &nbsp;|&nbsp; **500+ DSA problems** solved
-- 👯 Open to collaborate on **agentic AI** or impactful **open source** work
-- 📫 **harsh9995soni@gmail.com**
+- 💼 **Software Engineer + Agent Engineer @ Nagarro**, building agentic SDLC tooling · Prev. Full Stack Intern @ TailorTalk
+- ⚙️ Deep in **multi-agent orchestration**, **Spring Boot microservices** and **Next.js**
+- 🎓 B.Tech CSE, The NorthCap University, 2025 · CGPA 8.53
+- 🤝 Open to **agentic AI** and impactful **open source** work
+
+<div align="center">
+<img src="./assets/agent-loop.svg" width="100%" alt="Animated agent loop: plan, build, test, verify, ship" />
+</div>
 
 <br/>
 
@@ -49,24 +46,6 @@ Jira-style project tracker with **live multi-user collaboration** (WebSocket/STO
 </td>
 <td width="50%" valign="top">
 
-### 🧠 [BetterMind](https://github.com/harshcode1/BetterMind) — [Live Demo ↗](https://better-mind-mauve.vercel.app/)
-AI mental-health platform — TOTP **2FA**, AES encryption at rest, rate-limiter factory, 3-role RBAC, clinically-validated PHQ-9/GAD-7 assessments, AI companion.
-
-`Next.js 14` `MongoDB` `OpenAI` `JWT + 2FA`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔌 [QueryConnect](https://github.com/harshcode1/QueryConnect)
-Community Q&A platform with a clean layered Spring Boot architecture and an **Angular 19** frontend, containerized end-to-end with Docker Compose.
-
-`Spring Boot 3.4.5` `Angular 19` `MySQL` `Docker`
-
-</td>
-<td width="50%" valign="top">
-
 ### 🎬 [ai-video-pipeline](https://github.com/harshcode1/ai-video-pipeline) — [Docs ↗](https://github.com/harshcode1/ai-video-pipeline/wiki)
 Resumable AI video pipeline — TTS + AI image generation + ffmpeg render, with a **pluggable provider abstraction** that survived two live API-provider outages.
 
@@ -77,10 +56,10 @@ Resumable AI video pipeline — TTS + AI image generation + ffmpeg render, with 
 <tr>
 <td colspan="2" valign="top">
 
-### 📈 [Cryptonite](https://github.com/harshcode1/Cryptonite) — [Live Demo ↗](https://cryptonite-seven-phi.vercel.app/)
-PWA crypto trading simulator — 6 cached API routes behind a **4-layer fallback chain**, installable offline PWA, real-time P&L on a virtual wallet.
+### 🧠 [BetterMind](https://github.com/harshcode1/BetterMind) — [Live Demo ↗](https://better-mind-mauve.vercel.app/)
+AI mental-health platform — TOTP **2FA**, AES encryption at rest, rate-limiter factory, 3-role RBAC, clinically-validated PHQ-9/GAD-7 assessments, AI companion.
 
-`Next.js 14` `React 18` `CoinGecko API` `Recharts`
+`Next.js 14` `MongoDB` `OpenAI` `JWT + 2FA`
 
 </td>
 </tr>
@@ -101,10 +80,6 @@ PWA crypto trading simulator — 6 cached API routes behind a **4-layer fallback
 <p align="center">
   <img height="180em" src="./profile/stats.svg" alt="GitHub Stats" />
   <img height="180em" src="./profile/top-langs.svg" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=harshcode1&theme=radical&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <br/>

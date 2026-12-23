@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="150" viewBox="0 0 840 150" font-family="Consolas,Menlo,monospace">
+<rect width="840" height="150" rx="14" fill="#130a22"/>
+<path d="M 90.0 56 L 750.0 56 L 750.0 118 L 90.0 118 Z" fill="none" stroke="#3b2163" stroke-width="2" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/></path>
+<rect x="30" y="32" width="120" height="48" rx="10" fill="#22123d" stroke="#8A2BE2" stroke-width="2"><animate attributeName="fill" values="#8A2BE2;#8A2BE2;#22123d;#22123d;#8A2BE2" keyTimes="0;0.08;0.16;0.92;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="90.0" y="62" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">PLAN</text>
+<rect x="195" y="32" width="120" height="48" rx="10" fill="#22123d" stroke="#8A2BE2" stroke-width="2"><animate attributeName="fill" values="#22123d;#22123d;#8A2BE2;#22123d;#22123d" keyTimes="0;0.054;0.114;0.214;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="255.0" y="62" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">BUILD</text>
+<rect x="360" y="32" width="120" height="48" rx="10" fill="#22123d" stroke="#8A2BE2" stroke-width="2"><animate attributeName="fill" values="#22123d;#22123d;#8A2BE2;#22123d;#22123d" keyTimes="0;0.169;0.229;0.329;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="420.0" y="62" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">TEST</text>
+<rect x="525" y="32" width="120" height="48" rx="10" fill="#22123d" stroke="#8A2BE2" stroke-width="2"><animate attributeName="fill" values="#22123d;#22123d;#8A2BE2;#22123d;#22123d" keyTimes="0;0.283;0.343;0.443;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="585.0" y="62" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">VERIFY</text>
+<rect x="690" y="32" width="120" height="48" rx="10" fill="#22123d" stroke="#8A2BE2" stroke-width="2"><animate attributeName="fill" values="#22123d;#22123d;#8A2BE2;#22123d;#22123d" keyTimes="0;0.397;0.457;0.557;1" dur="6s" repeatCount="indefinite"/></rect>
+<text x="750.0" y="62" text-anchor="middle" font-size="17" font-weight="700" fill="#ffffff">SHIP</text>
+<circle r="6" fill="#e9d5ff"><animateMotion dur="6s" repeatCount="indefinite" path="M 90.0 56 L 750.0 56 L 750.0 118 L 90.0 118 Z"/></circle>
+<text x="420.0" y="139" text-anchor="middle" font-size="13" fill="#a78bfa">the loop: fail, learn, run it again</text></svg>
