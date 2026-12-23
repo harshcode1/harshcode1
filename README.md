@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:8A2BE2,100:1a0b2e&height=200&section=header&text=Harsh%20Soni&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%2B%20Agent%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Harsh Soni, Software Engineer + Agent Engineer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a0b2e,50:8A2BE2,100:1a0b2e&height=200&section=header&text=Harsh%20Soni&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%7C%20AI%20Agent%20Engineer&descSize=20&descAlignY=58" width="100%" alt="Harsh Soni, Software Engineer | AI Agent Engineer" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1100&color=8A2BE2&center=true&vCenter=true&width=750&lines=Building+multi-agent+systems;Zero+to+Hero+in+Agentic+AI;Java+%C2%B7+Spring+Boot+%C2%B7+Next.js+%C2%B7+MCP;Codeforces+Specialist+%C2%B7+500%2B+DSA+Solved" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=1100&color=8A2BE2&center=true&vCenter=true&width=750&lines=Building+multi-agent+systems;Zero+to+Hero+in+Agentic+AI;Always+learning+new+things;Java+%C2%B7+Spring+Boot+%C2%B7+Next.js+%C2%B7+MCP;Codeforces+Specialist+%C2%B7+500%2B+DSA+Solved" alt="Typing SVG" />
 
 <img src="https://komarev.com/ghpvc/?username=harshcode1&label=Profile%20views&color=8A2BE2&style=for-the-badge" alt="Profile views" />
 
@@ -21,7 +21,8 @@
 
 ## 👨‍💻 About Me
 
-- 💼 **Software Engineer + Agent Engineer @ Nagarro**, building agentic SDLC tooling · Prev. Full Stack Intern @ TailorTalk
+- 💼 **Software Engineer | AI Agent Engineer @ Nagarro**, building AI-SDLC tooling · Prev. Full Stack Intern @ TailorTalk
+- 📚 Currently learning: agents from scratch, evals, RAG and MCP servers
 - ⚙️ Deep in **multi-agent orchestration**, **Spring Boot microservices** and **Next.js**
 - 🎓 B.Tech CSE, The NorthCap University, 2025 · CGPA 8.53
 - 🤝 Open to **agentic AI** and impactful **open source** work
@@ -80,18 +81,6 @@ AI mental-health platform — TOTP **2FA**, AES encryption at rest, rate-limiter
 <p align="center">
   <img height="180em" src="./profile/stats.svg" alt="GitHub Stats" />
   <img height="180em" src="./profile/top-langs.svg" alt="Top Languages" />
-</p>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshcode1/harshcode1/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harshcode1/harshcode1/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/harshcode1/harshcode1/output/github-contribution-grid-snake.svg" />
-  </picture>
 </p>
 
 <br/>
