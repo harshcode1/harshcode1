@@ -87,7 +87,7 @@ AI mental-health platform — TOTP **2FA**, AES encryption at rest, rate-limiter
 
 ## 🏆 Achievements
 - 🥇 **[Amazon ML Summer School '23](https://drive.google.com/file/d/1V4rmHYpjghD-3Id72qTK7fu67MgWVMOP/view?usp=sharing)** — Selected from 60,000+ applicants (~5% acceptance rate)
-- ⚔️ **Codeforces Specialist** (1600+ rating, top 15% globally)
+- ⚔️ **Codeforces Expert** (1600+ rating)
 - 👨‍💻 **800+ DSA problems** solved across LeetCode, Codeforces & HackerRank
 - ☁️ **AWS Certified** — Cloud Developing & Cloud Foundations
 
